@@ -3,3 +3,5 @@ httpserver
 httpserver_fast
 fuzz_parser
 fuzz_standalone
+config.bat
+node_modules
